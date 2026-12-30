@@ -42,6 +42,12 @@
   <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft Store" width="200">
 </a>
 
+Or with winget:
+
+```powershell
+winget install 9PCMXNFHVB6F --source msstore
+```
+
 ### Option 2: Portable Version
 1. Download the latest `.zip` from [Releases](https://github.com/abusayed0206/bangla-calendar/releases/latest)
 2. Extract and run `bangla-calendar.exe`
